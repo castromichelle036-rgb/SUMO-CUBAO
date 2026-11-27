@@ -1,0 +1,12 @@
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    
+    <!-- lrt to mrt -->
+    <personFlow id="pf_0" begin="0.00" end="3600.00" perHour="20000.00">
+        <walk edges="780157093#1 1444856000#1 142237835#1 142237835#3 855760460 368569311#0 1454596535#1"/>
+    </personFlow>
+
+    <!-- mrt to lrt -->
+    <personFlow id="pf_1" begin="0.00" end="3600.00" perHour="20000.00">
+        <walk edges="58074960#2 368569314 25843630#0 25843630#1 1444856000#1 780157093#1"/>
+    </personFlow>
+</routes>

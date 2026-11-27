@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<configuration>
+    <input>
+        <net-file value="map.net.xml"/>
+        <route-files value="pedestrianF.rou.xml"/>
+        <processing>
+            <junction-taz value="true"/>
+        </processing>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+    </time>
+</configuration>
